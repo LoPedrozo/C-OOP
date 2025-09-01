@@ -1,0 +1,14 @@
+C:\Users\LorenZoka\Sistemas\bin\Debug\net8.0\Sistemas.exe
+C:\Users\LorenZoka\Sistemas\bin\Debug\net8.0\Sistemas.deps.json
+C:\Users\LorenZoka\Sistemas\bin\Debug\net8.0\Sistemas.runtimeconfig.json
+C:\Users\LorenZoka\Sistemas\bin\Debug\net8.0\Sistemas.dll
+C:\Users\LorenZoka\Sistemas\bin\Debug\net8.0\Sistemas.pdb
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.AssemblyInfoInputs.cache
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.AssemblyInfo.cs
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.csproj.CoreCompileInputs.cache
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.dll
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\refint\Sistemas.dll
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.pdb
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\Sistemas.genruntimeconfig.cache
+C:\Users\LorenZoka\Sistemas\obj\Debug\net8.0\ref\Sistemas.dll
